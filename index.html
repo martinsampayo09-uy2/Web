@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="es">
 <head><meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<meta name="description" content="Directorio de servicios, comercios y clasificados en Montevideo. Incluye TINMAR: abogado, tatuajes, lavadero, masajes, agro san, juegos y más. Contactá por WhatsApp o teléfono."/>
+<meta name="description" content="Directorio de servicios, comercios y clasificados en Montevideo. Incluye TINMAR: abogado, tatuajes, lavadero, masajes, agro san, juegos y planes web. Contactá por WhatsApp o teléfono."/>
 <title>Páginas Amarillas UY</title>
 <style>
 :root{
@@ -464,6 +464,82 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .card-actions{display:flex;gap:6px;flex-wrap:wrap;padding-top:10px;border-top:1px solid var(--line-soft)}
 .card-actions .btn{flex:1 1 auto;min-width:0}
 .card-actions .btn[disabled]{background:rgba(255,255,255,.05);color:#64748b;border-color:rgba(255,255,255,.08);cursor:not-allowed;pointer-events:none}
+
+/* PLANES WEB (EXTRAÍDOS DE TU WEB .COM) */
+.planes-box{
+  margin-top:30px;
+  background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:22px 20px;
+  box-shadow:var(--shadow);
+}
+.plan-container{
+  display:grid;
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  gap:18px;
+  margin-top:16px;
+}
+.plan-card{
+  background:rgba(11,27,46,.88);
+  border:1px solid var(--line);
+  border-radius:16px;
+  padding:24px 20px;
+  display:flex;
+  flex-direction:column;
+  position:relative;
+  transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease;
+}
+.plan-card:hover{
+  transform:translateY(-4px);
+  border-color:var(--cyan);
+  box-shadow:var(--shadow-hover);
+}
+.plan-card.popular{
+  border:2px solid var(--neon);
+  box-shadow:0 0 28px rgba(0,255,136,.14);
+}
+.popular-tag{
+  position:absolute;
+  top:-12px;
+  left:50%;
+  transform:translateX(-50%);
+  background:linear-gradient(90deg,var(--cyan),var(--neon));
+  color:#001321;
+  padding:3px 14px;
+  border-radius:999px;
+  font-size:.7rem;
+  font-weight:900;
+  letter-spacing:.04em;
+  white-space:nowrap;
+}
+.plan-card h3{margin:0 0 4px;font-size:1.12rem;color:#fff}
+.plan-sub{margin:0 0 12px;color:var(--ink-soft);font-size:.84rem}
+.plan-price{
+  font-size:1.55rem;
+  font-weight:900;
+  color:var(--cyan);
+  padding-bottom:12px;
+  margin-bottom:14px;
+  border-bottom:1px solid var(--line-soft);
+}
+.plan-price span{font-size:.78rem;font-weight:600;color:var(--muted)}
+.plan-card ul{list-style:none;margin:0 0 18px;padding:0;flex:1;display:grid;gap:8px}
+.plan-card ul li{color:var(--ink-soft);font-size:.86rem;display:flex;align-items:flex-start;gap:8px}
+.plan-card ul li .check{color:var(--neon);font-weight:900;flex-shrink:0}
+.btn-plan-basico{
+  background:rgba(8,189,245,.15);
+  color:#fff;
+  border:1px solid var(--cyan);
+}
+.btn-plan-basico:hover{background:var(--cyan);color:#001321}
+.btn-plan-premium{
+  background:linear-gradient(90deg,var(--cyan),var(--neon));
+  color:#001321;
+  font-weight:900;
+}
+.btn-plan-premium:hover{filter:brightness(1.06)}
+
 .publish-box{
   margin-top:32px;
   background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));
@@ -587,6 +663,9 @@ position:fixed;right:14px;bottom:14px;z-index:60;width:58px;height:58px;border-r
 .chat-send svg{width:18px;height:18px;fill:currentColor}
 .chat-footnote{font-size:.68rem;color:var(--muted);text-align:center;padding:0 10px 8px;background:#0a172b;flex-shrink:0}
 
+@media(max-width:920px){
+  .plan-container{grid-template-columns:1fr}
+}
 @media(max-width:820px){
   .publish-grid{grid-template-columns:1fr}
 }
@@ -627,6 +706,7 @@ position:fixed;right:14px;bottom:14px;z-index:60;width:58px;height:58px;border-r
     <nav>
       <a class="nav-link" href="#directorio">Directorio</a>
       <a class="nav-link" href="#rubros">Rubros</a>
+      <a class="nav-link" href="#planes">Planes</a>
       <a class="btn btn-yellow btn-sm" href="#publicar">Publicar gratis</a>
     </nav>
   </div>
@@ -742,6 +822,56 @@ position:fixed;right:14px;bottom:14px;z-index:60;width:58px;height:58px;border-r
     <h2>Guía de servicios y clasificados</h2>
   </div>
   <div class="grid" id="listingsGrid"></div>
+
+  <section class="planes-box" id="planes" aria-label="Planes Web">
+    <div class="section-head">
+      <div>
+        <h2>💼 Planes Web · Tu Web .COM</h2>
+        <p class="meta" style="margin:4px 0 0">Opciones adaptadas a tu negocio o emprendimiento, sin contratos</p>
+      </div>
+    </div>
+    <div class="plan-container">
+      <div class="plan-card">
+        <h3>Plan Gratis (.vercel.app)</h3>
+        <p class="plan-sub">Ideal para empezar online sin costo</p>
+        <div class="plan-price">$0 <span>hosting Vercel</span></div>
+        <ul>
+          <li><span class="check">✓</span> Subdominio gratis en <strong>.vercel.app</strong></li>
+          <li><span class="check">✓</span> Certificado SSL (HTTPS) incluido</li>
+          <li><span class="check">✓</span> Carga rápida y adaptable a celulares</li>
+          <li><span class="check">✓</span> Botón directo a WhatsApp, secciones y más</li>
+        </ul>
+        <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Gratis%20en%20Vercel%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn btn-plan-basico">Consultar Plan Gratis</a>
+      </div>
+
+      <div class="plan-card">
+        <h3>Plan Básico (.com)</h3>
+        <p class="plan-sub">Ideal para profesionales y servicios con dominio propio</p>
+        <div class="plan-price">$ / mes <span>o anual · .com</span></div>
+        <ul>
+          <li><span class="check">✓</span> Dominio propio <strong>.com</strong></li>
+          <li><span class="check">✓</span> Landing Page (1 sección moderna)</li>
+          <li><span class="check">✓</span> Diseño 100% adaptable a celulares</li>
+          <li><span class="check">✓</span> Botón directo a WhatsApp</li>
+        </ul>
+        <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20B%C3%A1sico%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn btn-plan-basico">Consultar Plan Básico</a>
+      </div>
+
+      <div class="plan-card popular">
+        <div class="popular-tag">MÁS ELEGIDO</div>
+        <h3>Plan Premium (.com)</h3>
+        <p class="plan-sub">Para comercios y catálogos completos con dominio .com</p>
+        <div class="plan-price">$ / mes <span>o anual · .com</span></div>
+        <ul>
+          <li><span class="check">✓</span> Dominio propio <strong>.com</strong> incluido</li>
+          <li><span class="check">✓</span> Sitio web completo multipágina</li>
+          <li><span class="check">✓</span> Catálogo de productos o servicios</li>
+          <li><span class="check">✓</span> Optimización SEO, Google y soporte</li>
+        </ul>
+        <a href="https://wa.me/59899295848?text=Hola,%20me%20interesa%20el%20Plan%20Premium%20(.com)%20desde%20Tu%20Web%20.COM" target="_blank" rel="noopener noreferrer" class="btn btn-plan-premium">Consultar Plan Premium</a>
+      </div>
+    </div>
+  </section>
 
   <section class="publish-box" id="publicar">
     <div class="section-head">
@@ -994,6 +1124,7 @@ const LISTINGS=[
 {id:"odonto-malvin",name:"Consultorio Dental Malvín",type:"Servicio",category:"Salud y Estética",zone:"Malvín",phone:"2614 8830",wa:"59899614883",hours:"Lun a Vie 9:00 a 19:00",price:"Con agenda",featured:false,available:true,img:"",imgAlt:"Consultorio dental en Malvín, Montevideo",web:"https://www.instagram.com/odontomalvin",desc:"Odontología general, limpiezas, restauraciones estéticas y atención de urgencias con reserva previa."} ];
 const CATEGORIES=["Todos","Abogados y Escribanos","Tatuajes","Masajes","Agro y Rural","Turismo","Juegos","Tienda","Hogar y Oficios","Gastronomía","Mudanzas y Fletes","Automotor","Alquileres y Ventas","Tecnología","Salud y Estética"];
 const WORDS=["escribanos","lavaderos","electricistas","mudanzas","pizzerías","gomerías","abogados","tatuajes","masajes","agro san","san gregorio","vascolet","tienda TINMAR"];
+const DEFAULT_SUGGESTIONS=["Planes web","Cómo publico","Abogados","Tienda","WhatsApp"];
 const state={q:"",zone:"",type:"",category:"Todos"};
 const chipsEl=document.getElementById("categoryChips"),gridEl=document.getElementById("listingsGrid"),activeFilterTextEl=document.getElementById("activeFilterText"),adminWaInput=document.getElementById("adminWaInput"),requestForm=document.getElementById("requestForm"),requestStatus=document.getElementById("requestStatus"),wordRotator=document.getElementById("wordRotator");
 let wordIdx=0;
@@ -1029,8 +1160,11 @@ loadAdminWa();renderChips();renderListings();
 
 const CHAT_QA=[
   {keys:["hola","buenas","buen dia","buenos dias","hey","saludos"],reply:"¡Hola! 👋 Soy el asistente de Páginas Amarillas UY. Puedo ayudarte a encontrar un servicio, comercio o clasificado en Montevideo. ¿Qué buscás?"},
+  {keys:["plan gratis","gratis","vercel"],reply:"🆓 <b>Plan Gratis (.vercel.app)</b> ($0 en hosting Vercel): subdominio <b>.vercel.app</b>, SSL/HTTPS, carga rápida adaptable a celulares y botón directo a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
+  {keys:["plan basico","plan básico","basico","básico","landing"],reply:"💼 <b>Plan Básico (.com)</b> (mensual o anual): dominio propio <b>.com</b>, Landing Page (1 sección moderna), diseño adaptable a celulares y botón a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
+  {keys:["plan premium","premium","catalogo","catálogo","multipagina","multipágina","planes","plan"],reply:"⭐ Contamos con <b>Plan Gratis (.vercel.app)</b>, <b>Plan Básico (.com)</b> y <b>Plan Premium (.com)</b> (mensual o anual, sin contratos).",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["como publico","publicar","publicar negocio","publicar gratis","quiero aparecer","cómo publico"],reply:"Para publicar tu negocio gratis: bajá hasta la sección <b>“Publicá tu negocio gratis”</b>, completá los recuadros y tocá <b>“Enviar por WhatsApp”</b>. Revisamos la ficha y la publicamos. ¿Querés que te lleve al formulario?",action:{label:"Ir al formulario",type:"scroll",target:"#publicar"}},
-  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar es <b>gratis</b>. Solo necesitás enviarnos los datos por WhatsApp y confirmamos la ficha antes de publicarla."},
+  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar en el directorio es <b>gratis</b>. Para sitios web, el Plan Gratis es $0 en hosting Vercel y los planes Básico y Premium (.com) tienen opciones mensuales o anuales.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["abogado","escribano","notario","juridico","legal","derecho"],reply:"Tenemos estudios jurídicos y escribanías. Por ejemplo: <b>Abogado Pablo Alesandre</b> (Centro), con asesoramiento notarial y consulta previa. ¿Querés que te muestre las fichas de <b>Abogados y Escribanos</b>?",action:{label:"Ver Abogados",type:"filter",category:"Abogados y Escribanos"}},
   {keys:["electricista","electricidad","tablero","luz"],reply:"Para instalaciones eléctricas y urgencias: <b>Electricidad y Tableros del Sur</b> en Cordón. ¿Querés ver esa categoría?",action:{label:"Ver Hogar y Oficios",type:"filter",category:"Hogar y Oficios"}},
   {keys:["mudanza","flete","traslado"],reply:"En <b>Mudanzas y Fletes</b> hay opciones con embalaje y personal, como Fletes y Mudanzas Oriental (Aguada). ¿Querés que filtre esa categoría?",action:{label:"Ver Mudanzas",type:"filter",category:"Mudanzas y Fletes"}},
@@ -1045,7 +1179,7 @@ const CHAT_QA=[
   {keys:["san gregorio","polanco","balneario","turismo","playa","tacuarembó"],reply:"🏖️ Visitá el portal de <b>San Gregorio de Polanco</b> en <a href='https://sangregoriosg.vercel.app' target='_blank' rel='noopener'>sangregoriosg.vercel.app</a> con información local y paseos. ¿Querés ver esa categoría?",action:{label:"Ver Turismo",type:"filter",category:"Turismo"}},
   {keys:["vascolet","juego","jugar","arcade","retro"],reply:"🎮 ¡Tiempo de jugar! Disfrutá del clásico juego retro <b>Vascolet</b> directamente online en <a href='https://webport.itch.io/vascolet1' target='_blank' rel='noopener'>este enlace</a>. ¿Querés ver esa categoría?",action:{label:"Ver Juegos",type:"filter",category:"Juegos"}},
   {keys:["tienda","comprar","producto","tinmar tienda"],reply:"🛒 Explorá la <b>Tienda TINMAR</b> en línea con gran catálogo y productos variados visitándola <a href='https://tinmar.vercel.app' target='_blank' rel='noopener'>aquí</a>. ¿Querés ver esa categoría?",action:{label:"Ver Tienda",type:"filter",category:"Tienda"}},
-  {keys:["pagina web","página web","sitio web","diseño web","programacion","programación","desarrollo web","solicita"],reply:"🚀 Impulsá tu negocio con una página web moderna, ultrarrápida y adaptable. Solicitá tu presupuesto en <a href='https://tinmar.vercel.app/solicita' target='_blank' rel='noopener'>tinmar.vercel.app/solicita</a>."},
+  {keys:["pagina web","página web","sitio web","diseño web","programacion","programación","desarrollo web","solicita"],reply:"🚀 Impulsá tu negocio con una página web moderna, ultrarrápida y adaptable. Mirá nuestras opciones en <a href='#planes'>Planes Web</a>.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["lavadero","ropa","lavar","secado","prendas","union","unión"],reply:"🧺 El <b>Lavadero Unión</b> brinda servicio de lavado y secado de ropa rápido, eficiente y de calidad. ¿Querés ver esa categoría?",action:{label:"Ver Automotor",type:"filter",category:"Automotor"}},
   {keys:["whatsapp","contacto","telefono","teléfono","llamar","comunicar","numero","número"],reply:"📞 Nuestro teléfono directo es <b>099 295 848</b>. Podés escribirnos por <a href='https://wa.me/59899295848?text=Hola,%20vengo%20desde%20el%20portal%20TINMAR' target='_blank' rel='noopener'>WhatsApp</a> o a martinsampayo9@gmail.com. También cada ficha tiene botones de WhatsApp y Llamar."},
   {keys:["gracias","muchas gracias","perfecto","ok","listo","excelente"],reply:"¡De nada! 🙌 Si necesitás algo más, escribime. Para publicar tu negocio, usá el formulario de la página."},
@@ -1146,7 +1280,7 @@ renderSuggestions(DEFAULT_SUGGESTIONS);} else {
         b.addEventListener("click",()=>executeAction({type:"filter",category:found}));
 wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat();
       } else {
-        pushMessage("bot","No tengo una respuesta guardada para eso 🤔. Podés escribirme palabras como <b>abogado</b>, <b>tatuaje</b>, <b>masajes</b>, <b>agro san</b>, <b>san gregorio</b>, <b>vascolet</b>, <b>tienda</b>, <b>lavadero</b> o <b>publicar</b>.",{pending:true});
+        pushMessage("bot","No tengo una respuesta guardada para eso 🤔. Podés escribirme palabras como <b>planes</b>, <b>abogado</b>, <b>tatuaje</b>, <b>masajes</b>, <b>agro san</b>, <b>san gregorio</b>, <b>vascolet</b>, <b>tienda</b>, <b>lavadero</b> o <b>publicar</b>.",{pending:true});
         const wrap=document.createElement("div");wrap.className="msg-row bot";
         wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;
 const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent="📨 Enviar conversación al equipo";
@@ -1161,8 +1295,8 @@ chatPanel.classList.add("open");chatFab.setAttribute("aria-expanded","true");
     chatOpened=true;
     const saved=loadHistory();
     if(saved.length){chatHistory=saved;saved.forEach(m=>renderMessage(m,false));}
- else{setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY (TINMAR)</b>. Podés preguntarme por rubros, cómo publicar o si es gratis. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS);},250);}
-    if(!chatHistory.some(m=>m.role==="bot")){setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY</b>. Podés preguntarme por rubros, cómo publicar o si es gratis. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS);},250);}  }
+ else{setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY (TINMAR)</b>. Podés preguntarme por rubros, planes web, cómo publicar o si es gratis. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS);},250);}
+    if(!chatHistory.some(m=>m.role==="bot")){setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY</b>. Podés preguntarme por rubros, planes web, cómo publicar o si es gratis. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS);},250);}  }
   setTimeout(()=>chatInput.focus(),300);}
 function closeChat(){chatPanel.classList.remove("open");chatFab.setAttribute("aria-expanded","false")}
 chatFab.addEventListener("click",()=>{if(chatPanel.classList.contains("open"))closeChat();else openChat()});
