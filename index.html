@@ -19,6 +19,7 @@
   --yellow-ink:#09111e;
   --cyan:#08bdf5;
   --neon:#00ff88;
+  --green-line:var(--neon);
   --accent:#08bdf5;
   --accent-soft:rgba(8,189,245,.14);
   --wa:#22c55e;
@@ -300,19 +301,19 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .billing-btn{border:0;background:transparent;color:var(--ink-soft);padding:7px 14px;border-radius:999px;font-size:.82rem;font-weight:700;cursor:pointer}
 .billing-btn.active{background:linear-gradient(135deg,var(--yellow),#f59e0b);color:var(--yellow-ink)}
 .compare-wrap{width:100%;overflow-x:visible;margin-top:14px;border-radius:14px;border:1px solid var(--line);background:#071324}
-.compare-table{width:100%;min-width:0;table-layout:fixed;border-collapse:collapse;text-align:center}
-.compare-table th,.compare-table td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.08);font-size:clamp(.72rem,2.4vw,.88rem);vertical-align:middle;word-break:break-word;overflow-wrap:anywhere}
+.compare-table{width:100%;min-width:0;table-layout:fixed;border-collapse:separate;border-spacing:0;text-align:center}
+.compare-table th,.compare-table td{padding:10px 8px;border-bottom:1px solid rgba(255,255,255,.08);font-size:clamp(.7rem,2.2vw,.86rem);vertical-align:middle;word-break:break-word;overflow-wrap:anywhere}
 .compare-table thead th{background:#0a1d36;color:#fff;font-weight:800;border-bottom:2px solid var(--cyan)}
-.compare-table thead th:first-child,.compare-table tbody td:first-child{text-align:left;font-weight:700;color:var(--ink)}
+.compare-table thead th:first-child,.compare-table tbody td:first-child{text-align:left;font-weight:700;color:var(--ink);border-right:1px solid var(--green-line)}
 .compare-table tbody tr:nth-child(even){background:rgba(255,255,255,.02)}
 .compare-table tbody tr:hover{background:rgba(8,189,245,.07)}
-.col-highlight{background:rgba(8,189,245,.12) !important;border-left:1px solid rgba(0,255,136,.35);border-right:1px solid rgba(0,255,136,.35)}
+.col-highlight{background:rgba(8,189,245,.12) !important;border-left:1px solid var(--green-line);border-right:1px solid var(--green-line)}
 .compare-table thead th.col-highlight{background:linear-gradient(180deg,#0f355e,#0a2342) !important;color:var(--neon)}
 .plan-pill{display:inline-block;margin-top:4px;padding:2px 7px;border-radius:999px;font-size:.66rem;font-weight:900;background:var(--neon);color:#041f0e}
 .check-ok{color:var(--neon);font-weight:900;font-size:1.05rem}
 .compare-cta-row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:14px}
 @media(max-width:720px){.compare-cta-row{grid-template-columns:1fr}}
-@media(max-width:560px){.compare-table th,.compare-table td{padding:8px 5px;font-size:.68rem}.plan-pill{padding:2px 5px;font-size:.58rem}}
+@media(max-width:560px){.compare-table th,.compare-table td{padding:8px 5px;font-size:.66rem}.plan-pill{padding:2px 5px;font-size:.58rem}}
 
 /* PUBLICAR */
 .publish-box{margin-top:32px;background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
@@ -331,17 +332,17 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}
 .modal-head h3{margin:0;font-size:1.1rem;color:#fff}
 
-footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--line);padding:20px 14px;color:var(--muted);font-size:.86rem}
+footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top:1px solid var(--line);padding:20px 14px calc(24px + env(safe-area-inset-bottom, 0px));color:var(--muted);font-size:.86rem}
 .footer-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .footer-inner strong{color:#fff}
 
 /* CHAT */
-.chat-fab{position:fixed;right:14px;bottom:14px;z-index:60;width:58px;height:58px;border-radius:50%;border:none;background:linear-gradient(135deg, var(--cyan), #0284c7);color:#04101e;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 25px rgba(8,189,245,.45);transition:transform .15s,box-shadow .15s}
+.chat-fab{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom, 0px));z-index:60;width:58px;height:58px;border-radius:50%;border:none;background:linear-gradient(135deg, var(--cyan), #0284c7);color:#04101e;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 25px rgba(8,189,245,.45);transition:transform .15s,box-shadow .15s}
 .chat-fab:hover{transform:translateY(-2px) scale(1.05);box-shadow:0 12px 30px rgba(8,189,245,.65)}
 .chat-fab svg{width:26px;height:26px;fill:currentColor}
 .chat-fab .chat-badge{position:absolute;top:-3px;right:-3px;background:#ef4444;color:#fff;font-size:.66rem;font-weight:800;min-width:19px;height:19px;border-radius:999px;display:flex;align-items:center;justify-content:center;padding:0 4px;border:2px solid #06101e;opacity:0;transform:scale(.5);transition:opacity .2s,transform .2s}
 .chat-fab .chat-badge.show{opacity:1;transform:scale(1)}
-.chat-panel{position:fixed;right:14px;bottom:84px;z-index:61;width:min(370px,calc(100vw - 28px));height:min(560px,calc(100vh - 120px));background:#0a172b;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.7);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);opacity:0;transform:translateY(14px) scale(.98);pointer-events:none;transition:opacity .2s ease,transform .2s ease}
+.chat-panel{position:fixed;right:14px;bottom:calc(88px + env(safe-area-inset-bottom, 0px));z-index:61;width:min(370px,calc(100vw - 28px));height:min(560px,calc(100vh - 120px));background:#0a172b;border-radius:18px;box-shadow:0 24px 60px rgba(0,0,0,.7);display:flex;flex-direction:column;overflow:hidden;border:1px solid var(--line);opacity:0;transform:translateY(14px) scale(.98);pointer-events:none;transition:opacity .2s ease,transform .2s ease}
 .chat-panel.open{opacity:1;transform:translateY(0) scale(1);pointer-events:auto}
 .chat-head{background:linear-gradient(135deg, #0f294a, #081a30);color:#fff;padding:12px 14px;display:flex;align-items:center;gap:10px;flex-shrink:0;border-bottom:1px solid var(--line)}
 .chat-head .avatar{width:36px;height:36px;border-radius:50%;background:var(--cyan);color:#04101e;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.95rem;flex-shrink:0}
@@ -385,14 +386,15 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
 .chat-footnote{font-size:.68rem;color:var(--muted);text-align:center;padding:0 10px 8px;background:#0a172b;flex-shrink:0}
 
 @media(max-width:560px){
+  footer{margin-bottom:92px;padding:22px 14px 30px}
   .hub-panel{margin:16px 12px 4px;padding:18px 12px}
   .hub-grid{gap:20px 10px}
   .hub-weather-stats{font-size:.7rem;gap:4px 8px}
   .form-grid{grid-template-columns:repeat(2,1fr);gap:8px}
   .form-grid .span-2{grid-column:1/-1}
-  .chat-fab{width:54px;height:54px}
+  .chat-fab{width:54px;height:54px;bottom:calc(22px + env(safe-area-inset-bottom, 0px))}
   .chat-fab svg{width:24px;height:24px}
-  .chat-panel{right:10px;bottom:76px;width:calc(100vw - 20px);height:min(520px,calc(100vh - 100px))}
+  .chat-panel{right:10px;bottom:calc(92px + env(safe-area-inset-bottom, 0px));width:calc(100vw - 20px);height:min(520px,calc(100vh - 100px))}
   .grid{grid-template-columns:repeat(2,1fr);gap:10px}
   .card-media{aspect-ratio:4/3}
   .card-body{padding:10px;gap:6px}
@@ -432,7 +434,7 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
   <div class="hero-inner">
     <div class="hero-top">
       <div>
-        <h1>Encontrá <span class="word-rotator" id="wordRotator"><span class="word">abogado</span></span></h1>
+        <h1>Encontrá <span class="word-rotator" id="wordRotator"><span class="word">TODO</span></span></h1>
       </div>
     </div>
   </div>
@@ -466,18 +468,18 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
     </div>
 
     <div class="hub-box">
-      <div class="hub-radio-title">📻 RADIO</div>
-      <div class="hub-radio-sub">🎶 Música activa</div>
+<div class="hub-radio-title">📻 RADIO</div>
+      <div class="hub-radio-sub">🎶 Música</div>
       <button class="radio-play-btn" id="radioToggleBtn" type="button" aria-label="Reproducir o pausar radio">
         <svg id="radioPlayIcon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
       </button>
       <div class="hub-radio-status" id="radioStatusText">• PAUSADO</div>
-      <audio id="radioAudio" preload="none"></audio>
+<audio id="radioAudio" preload="none"></audio>
     </div>
 
     <div class="hub-box">
       <div class="hub-sug-icon" aria-hidden="true">💡</div>
-      <div class="hub-sug-title">SUGERENCIA</div>
+   <div class="hub-sug-title">SUGERENCIA</div>
       <div class="hub-sug-sub">Ayúdanos a mejorar</div>
       <button class="hub-sug-btn" id="openSugModalBtn" type="button">ESCRIBIR</button>
     </div>
@@ -496,20 +498,14 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
 </section>
 
 <main class="container">
-  <div class="section-head" id="rubros"> </div>
+<div class="section-head" id="rubros"></div>
   <div class="chips" id="categoryChips"></div>
-
-  <div class="section-head" id="directorio">
-    <h2>Guía de servicios y clasificados</h2>
-  </div>
-  <div class="grid" id="listingsGrid"></div>
-
-  <section class="planes-box" id="planes" aria-label="Planes Web">
+ <div class="section-head" id="directorio">
+    <div class="grid" id="listingsGrid"></div>
+<section class="planes-box" id="planes" aria-label="Planes Web">
     <div class="planes-toolbar">
-      <div>
-        <h2 style="margin:0">💼 Tipos de contratar tu web</h2>
-        <p class="meta" style="margin:4px 0 0">Comparativa directa · Sin contratos obligatorios</p>
-      </div>
+   <div>
+<h2 style="margin:0">💼 Tipos de contratar tu web</h2> </div>
       <div class="billing-switch" role="group" aria-label="Modalidad">
         <button type="button" class="billing-btn active" data-mode="mensual">Mensual</button>
         <button type="button" class="billing-btn" data-mode="anual">Anual</button>
@@ -528,46 +524,45 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
         </thead>
         <tbody>
           <tr>
-            <td>Precio / referencia</td>
-            <td id="cmpPriceGratis">$0</td>
-            <td class="col-highlight" id="cmpPriceBasico">$ / mes</td>
-            <td id="cmpPricePremium">$ / mes</td>
+            <td>Uruguay (depende)</td>
+            <td id="cmpUyGratis">$0</td>
+            <td class="col-highlight" id="cmpUyBasico">USD 30–40 / mes</td>
+  <td id="cmpUyPremium">USD 65–85/mes</td>
           </tr>
           <tr>
             <td>Dominio</td>
             <td>Subdominio .vercel.app</td>
             <td class="col-highlight"><span class="check-ok">✓</span> Propio .com</td>
-            <td><span class="check-ok">✓</span> Propio .com</td>
-          </tr>
-          <tr>
-            <td>Certificado SSL (HTTPS)</td>
-            <td><span class="check-ok">✓</span></td>
+<td><span class="check-ok">✓</span> Propio .com</td></tr>
+ <tr> <td>Certificado SSL (HTTPS)</td>
+ <td><span class="check-ok">✓</span></td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-            <td><span class="check-ok">✓</span></td>
+<td><span class="check-ok">✓</span></td></tr>
+ <tr><td>Diseños adaptable a celulares</td>
+   <td><span class="check-ok">✓</span></td>
+     <td class="col-highlight"><span class="check-ok">✓</span></td>
+     <td><span class="check-ok">✓</span></td>
           </tr>
           <tr>
-            <td>Diseño adaptable a celulares</td>
-            <td><span class="check-ok">✓</span></td>
+      <td>Chatbot , Formulario , WhatsApp</td>
+      <td><span class="check-ok">✓</span></td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-            <td><span class="check-ok">✓</span></td>
-          </tr>
+ <td><span class="check-ok">✓</span></td></tr>
           <tr>
-            <td>Botón directo a WhatsApp</td>
-            <td><span class="check-ok">✓</span></td>
+            <td>Videos, fotos audios</td>
+            <td>Pocas</td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-            <td><span class="check-ok">✓</span></td>
+<td><span class="check-ok">✓</span>Completo</td>
           </tr>
           <tr>
-            <td>Productos, secciones o multipágina</td>
-            <td><span class="check-ok">✓</span></td>
+     <td>Productos, secciones , multipágina</td>
+    <td>Básico</td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-            <td><span class="check-ok">✓</span> Completo</td>
-          </tr>
-          <tr>
-            <td>SEO, Google Maps y soporte</td>
+<td><span class="check-ok">✓</span> Completo</td></tr>
+<tr> <td>SEO, Google Maps y soporte</td>
             <td>Básico</td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-            <td><span class="check-ok">✓</span> Prioritario</td>
+<td><span class="check-ok">✓</span> Prioritario</td>
           </tr>
         </tbody>
       </table>
@@ -583,10 +578,7 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
   <section class="publish-box" id="publicar">
     <div class="section-head">
       <div>
-        <h2>Publicá tu negocio gratis</h2>
-        <p class="meta" style="margin:4px 0 0">Completá los recuadros. Al enviar se abre WhatsApp con el pedido listo para revisar y publicar.</p>
-      </div>
-    </div>
+<h2>Publicá tu negocio gratis</h2></div></div>
     <div class="publish-grid">
       <form class="form-grid" id="requestForm">
         <div class="field"><label for="pubName">Nombre *</label><input id="pubName" type="text" required placeholder="Ej: ABOGADO PABLO ALESANDRE"/></div>
@@ -603,24 +595,17 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
           <button class="btn btn-wa" type="submit">Enviar por WhatsApp</button>
         </div>
         <div class="span-2 status-msg" id="requestStatus" role="status" aria-live="polite"></div>
-      </form>
-    </div>
-  </section>
-</main>
+      </form> </div></section></main>
 
 <footer>
   <div class="footer-inner">
-    <div><strong>Páginas Amarillas UY</strong> · Directorio de Montevideo</div>
-    <div>Fichas publicadas previa revisión.</div>
-  </div>
+<div><strong>TU WEB .COM</strong></div></div>
 </footer>
-
 <div class="modal-backdrop" id="sugModal" role="dialog" aria-modal="true" aria-labelledby="sugModalTitle">
   <div class="modal">
     <div class="modal-head">
-      <h3 id="sugModalTitle">💡 Enviar sugerencia</h3>
-      <button class="btn btn-outline btn-sm" type="button" id="closeSugModalBtn">Cerrar</button>
-    </div>
+<h3 id="sugModalTitle">💡 Enviar sugerencia</h3>
+      <button class="btn btn-outline btn-sm" type="button" id="closeSugModalBtn">Cerrar</button></div>
     <p class="meta" style="margin:0">Tu mensaje se enviará directo por WhatsApp al <b>099 295 848</b></p>
     <form id="sugForm" style="display:flex;flex-direction:column;gap:10px">
       <div class="field">
@@ -664,7 +649,7 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
 </section>
 
 <script>
-const RADIO_STREAM_URL = "https://traxx008.ice.infomaniak.ch/traxx008-128.mp3";
+const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxfm.de/";
 
 (function(){
   const clockEl = document.getElementById("liveClock");
@@ -800,17 +785,17 @@ const ADMIN_WA_KEY="paginas_amarillas_uy_admin_wa_v1";
 const TINMAR_WA="59899295848";
 const LISTINGS=[
   {id:"tinmar-tienda",name:"TINMAR Tienda",type:"Comercio",category:"Tienda",zone:"Montevideo",phone:"099 295 848",wa:TINMAR_WA,hours:"Atención 24h",price:"Compra online",featured:true,available:true,img:"https://i.ibb.co/MWmndFc/1793820466018.jpg",imgAlt:"Tienda TINMAR",web:"https://tinmar.vercel.app",desc:"Productos y variedad. Tienda online de TINMAR con envíos en Montevideo."},
-  {id:"tinmar-abogado",name:"ABOGADO PABLO ALESANDRE",type:"Servicio",category:"Abogados y Escribanos",zone:"Centro",phone:"099 412 880",wa:TINMAR_WA,hours:"Lun a Vie 10:00 a 18:00",price:"Consulta previa",featured:true,available:true,img:"https://i.ibb.co/5hCFkk3Z/Screenshot-20261030-171925-Chrome.jpg",imgAlt:"Abogado Pablo Alesandre",web:"https://pabloalesandre.vercel.app",desc:"Asesoramiento jurídico y notarial: compraventas, contratos, sucesiones, testamentos y trámites inmobiliarios."},
+  {id:"tinmar-abogado",name:"ABOGADO PABLO ALESANDRE",type:"Servicio",category:"Abogados y Abogado",zone:"Centro",phone:"099 412 880",wa:TINMAR_WA,hours:"Lun a Vie 10:00 a 18:00",price:"Consulta previa",featured:true,available:true,img:"https://i.ibb.co/5hCFkk3Z/Screenshot-20261030-171925-Chrome.jpg",imgAlt:"Abogado Pablo Alesandre",web:"https://pabloalesandre.vercel.app",desc:"Asesoramiento jurídico y notarial: compraventas, contratos, sucesiones, testamentos y trámites inmobiliarios."},
   {id:"tinmar-tatuajes",name:"JAVIER TATTOO",type:"Servicio",category:"Tatuajes",zone:"Montevideo",phone:"099 295 848",wa:TINMAR_WA,hours:"Coordinar turno",price:"Presupuesto personalizado",featured:true,available:true,img:"https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=800",imgAlt:"Tatuajes personalizados",web:"https://javiertato.vercel.app",desc:"Tatuajes personalizados con diseños únicos y estilo propio. Higiene y prolijidad."},
   {id:"tinmar-lavadero",name:"LAVADERO UNIÓN",type:"Comercio",category:"Automotor",zone:"Unión",phone:"099 295 848",wa:TINMAR_WA,hours:"Lun a Sáb 8:00 a 19:00",price:"Lavado y detailing",featured:true,available:true,img:"https://images.unsplash.com/photo-1604335399105-a0c585fd81a1?w=800",imgAlt:"Lavadero Unión",web:"https://lavaderounion.vercel.app",desc:"Lavado de ropa y prendas rápido y confiable. También lavado de autos y tapizados."},
   {id:"tinmar-agrosan",name:"AGRO SAN · Baño de animales",type:"Servicio",category:"Agro y Rural",zone:"Tacuarembó",phone:"098 461 737",wa:"59898461737",hours:"Coordinar visita",price:"Presupuesto móvil",featured:true,available:true,img:"https://i.ibb.co/bggmJPjC/Screenshot-20261105-123817-Whats-App-Business.jpg",imgAlt:"Agro San - Baño de animales",web:"https://agrosan.vercel.app",desc:"Baño de aspersión móvil para control de ectoparásitos y garrapatas. Matías Olivera - Tacuarembó."},
   {id:"el-sabor-de-sg",name:"EL SABOR DE SG",type:"Comercio",category:"Gastronomía",zone:"San Gregorio de Polanco",phone:"099 295 848",wa:TINMAR_WA,hours:"Consultar horarios",price:"Pedidos por WhatsApp y Web",featured:true,available:true,img:"https://i.ibb.co/qMk1Vnfy/FB-IMG-1798518647350.jpg",imgAlt:"El Sabor de SG - Gastronomía en San Gregorio de Polanco",web:"https://elsabordesg.vercel.app",desc:"Comidas caseras, minutas y especialidades en San Gregorio de Polanco. Pedidos directos desde nuestra web o por WhatsApp."},
   {id:"tinmar-masajes",name:"MASAJES · Relajación y bienestar",type:"Servicio",category:"Masajes",zone:"Montevideo",phone:"099 295 848",wa:TINMAR_WA,hours:"Coordinar cita",price:"Consultar",featured:true,available:true,img:"https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800",imgAlt:"Masajes relajantes",web:"",desc:"Masajes descontracturantes, relajación y equilibrio corporal. Turnos coordinados por WhatsApp."},
   {id:"tinmar-vascolet",name:"VASCOLET · Juego online",type:"Juego",category:"Juegos",zone:"Online",phone:"099 295 848",wa:TINMAR_WA,hours:"Disponible 24h",price:"Gratis",featured:true,available:true,img:"https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800",imgAlt:"Juego Vascolet",web:"https://webport.itch.io/vascolet1",desc:"Juego retro online gratuito. Entretenimiento arcade para jugar desde el navegador."},
-  {id:"san-gregorio-polanco",name:"San Gregorio de Polanco · Portal y turismo",type:"Servicio",category:"Turismo",zone:"San Gregorio de Polanco",phone:"099 295 848",wa:TINMAR_WA,hours:"Disponible 24h",price:"Acceso libre",featured:true,available:true,img:"",imgAlt:"San Gregorio de Polanco, Tacuarembó",web:"https://sangregoriosg.vercel.app",desc:"Guía local, playas, paseos y datos útiles de San Gregorio de Polanco en el departamento de Tacuarembó."}
+  {id:"san-gregorio-polanco",name:"San Gregorio de Polanco ",type:"Servicio",category:"Turismo",zone:"San Gregorio de Polanco",phone:"099 295 848",wa:TINMAR_WA,hours:"",price:"Acceso libre",featured:true,available:true,img:"",imgAlt:"San Gregorio de Polanco, Tacuarembó",web:"https://sangregoriosg.vercel.app",desc:"Guía local, playas, paseos y datos útiles de San Gregorio de Polanco en el departamento de Tacuarembó."}
 ];
-const CATEGORIES=["Todos","Abogados y Escribanos","Tatuajes","Masajes","Agro y Rural","Turismo","Juegos","Tienda","Gastronomía","Automotor"];
-const WORDS=["abogado","escribanos","lavaderos","tatuajes","masajes","agro san","el sabor de sg","san gregorio","vascolet","tienda TINMAR"];
+const CATEGORIES=["Todos","Abogados y Abogado","Tatuajes","Masajes","Agro y Rural","Turismo","Juegos","Tienda","Gastronomía","Automotor"];
+const WORDS=["abogado","Abogado","lavaderos","tatuajes","masajes","agro san","el sabor de sg","san gregorio","vascolet","tienda TINMAR"];
 const DEFAULT_SUGGESTIONS=["Planes web","Cómo publico","Abogados","Tienda","WhatsApp"];
 const state={q:"",zone:"",type:"",category:"Todos"};
 const chipsEl=document.getElementById("categoryChips"),gridEl=document.getElementById("listingsGrid"),activeFilterTextEl=document.getElementById("activeFilterText"),adminWaInput=document.getElementById("adminWaInput"),requestForm=document.getElementById("requestForm"),requestStatus=document.getElementById("requestStatus"),wordRotator=document.getElementById("wordRotator");
@@ -868,18 +853,20 @@ loadAdminWa();renderChips();renderListings();
 
 (function(){
   const btns = document.querySelectorAll(".billing-btn");
-  const pBasico = document.getElementById("cmpPriceBasico");
-  const pPremium = document.getElementById("cmpPricePremium");
+  const uyGratis = document.getElementById("cmpUyGratis");
+  const uyBasico = document.getElementById("cmpUyBasico");
+  const uyPremium = document.getElementById("cmpUyPremium");
   const links = document.querySelectorAll("[data-cmp-plan]");
   let mode = "mensual";
   function updateCompare(){
     const anual = mode === "anual";
-    if(pBasico) pBasico.textContent = anual ? "$ / año (.com)" : "$ / mes (.com)";
-    if(pPremium) pPremium.textContent = anual ? "$ / año (completo)" : "$ / mes (completo)";
+    if(uyGratis) uyGratis.textContent = "$0";
+    if(uyBasico) uyBasico.textContent = anual ? "USD 300–380 / año" : "USD 30–40 / mes";
+    if(uyPremium) uyPremium.textContent = anual ? "USD 550–780 / año" : "USD 65–85 / mes";
     const wa = saveAdminWa(adminWaInput ? adminWaInput.value : TINMAR_WA);
     links.forEach(a => {
       const plan = a.dataset.cmpPlan;
-      const msg = `Hola, quiero consultar por el ${plan} (modalidad ${mode}) desde Páginas Amarillas UY.`;
+      const msg = `Hola, quiero consultar por el ${plan} (modalidad ${mode}, referencia UY/AR) desde Páginas Amarillas UY.`;
       a.href = `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;
     });
   }
@@ -894,12 +881,12 @@ loadAdminWa();renderChips();renderListings();
 
 const CHAT_QA=[
   {keys:["hola","buenas","buen dia","buenos dias","hey","saludos"],reply:"¡Hola! 👋 Soy el asistente de Páginas Amarillas UY. Puedo ayudarte a encontrar un servicio, comercio o clasificado en Montevideo. ¿Qué buscás?"},
-  {keys:["abogado","escribano","alesandre","legal"],reply:"⚖️ En el directorio figura <b>ABOGADO PABLO ALESANDRE</b> (Centro · Lun a Vie 10:00 a 18:00).",action:{label:"Ver Abogados",type:"filter",category:"Abogados y Escribanos"}},
-  {keys:["plan gratis","gratis","vercel"],reply:"🆓 <b>Plan Gratis (.vercel.app)</b> ($0 en hosting Vercel): subdominio <b>.vercel.app</b>, SSL/HTTPS, carga rápida adaptable a celulares y botón directo a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
-  {keys:["plan basico","plan básico","basico","básico","landing"],reply:"💼 <b>Plan Básico (.com)</b> (mensual o anual): dominio propio <b>.com</b>, Landing Page (1 sección moderna), diseño adaptable a celulares y botón a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
-  {keys:["plan premium","premium","catalogo","catálogo","multipagina","multipágina","planes","plan"],reply:"⭐ Contamos con <b>Plan Gratis (.vercel.app)</b>, <b>Plan Básico (.com)</b> y <b>Plan Premium (.com)</b> (mensual o anual, sin contratos).",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
+  {keys:["abogado","alesandre","legal"],reply:"⚖️ En el directorio figura <b>ABOGADO PABLO ALESANDRE</b> (Centro · Lun a Vie 10:00 a 18:00).",action:{label:"Ver Abogados",type:"filter",category:"Abogado"}},
+  {keys:["plan gratis","gratis","vercel"],reply:"🆓 <b>Plan Gratis (.vercel.app)</b> ($0 en hosting): subdominio <b>.vercel.app</b>, SSL/HTTPS, videos, fotos y audios básicos, carga rápida adaptable a celulares y botón directo a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
+  {keys:["plan basico","plan básico","basico","básico","landing"],reply:"💼 <b>Plan Básico (.com)</b>: referencia UY USD 30–40/mes (o USD 300–380/año) y AR USD 25–35/mes (o USD 250–340/año). Dominio propio .com + WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
+  {keys:["plan premium","premium","catalogo","catálogo","","multipágina","planes","plan"],reply:"⭐ <b>Plan Premium (.com completo)</b>: referencia UY USD 65–85/mes (o USD 550–780/año) y AR USD 50–75/mes (o USD 480–700/año). Multipágina, SEO/Maps y soporte prioritario.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["como publico","publicar","publicar negocio","publicar gratis","quiero aparecer","cómo publico"],reply:"Para publicar tu negocio gratis: bajá hasta la sección <b>“Publicá tu negocio gratis”</b>, completá los recuadros y tocá <b>“Enviar por WhatsApp”</b>. Revisamos la ficha y la publicamos. ¿Querés que te lleve al formulario?",action:{label:"Ir al formulario",type:"scroll",target:"#publicar"}},
-  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar en el directorio es <b>gratis</b>. Para sitios web, el Plan Gratis es $0 en hosting Vercel y los planes Básico y Premium (.com) tienen opciones mensuales o anuales.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}}
+  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar en el directorio es <b>gratis</b>. Los planes web tienen referencia en USD para Uruguay y Argentina (mensual o anual) en la tabla de planes.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}}
 ];
 const CHAT_HISTORY_KEY="paginas_amarillas_uy_chat_v1";
 const chatFab=document.getElementById("chatFab"),chatBadge=document.getElementById("chatBadge"),chatPanel=document.getElementById("chatPanel"),chatBody=document.getElementById("chatBody"),chatSuggestions=document.getElementById("chatSuggestions"),chatForm=document.getElementById("chatForm"),chatInput=document.getElementById("chatInput"),chatClose=document.getElementById("chatClose"),chatStatus=document.getElementById("chatStatus");
