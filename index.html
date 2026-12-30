@@ -127,18 +127,6 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .word-rotator .word::after{content:"";position:absolute;left:0;right:0;bottom:.02em;height:.14em;background:var(--cyan);z-index:-1;border-radius:2px;animation:underlineGrow .5s ease-out}
 @keyframes wordIn{from{opacity:0;transform:translateY(8px) scale(.95)}to{opacity:1;transform:translateY(0) scale(1)}}
 @keyframes underlineGrow{from{transform:scaleX(0);transform-origin:left}to{transform:scaleX(1);transform-origin:left}}
-.search-box{
-  background:rgba(12,28,51,.88);
-  backdrop-filter:blur(10px);
-  border:1px solid var(--line);
-  border-radius:16px;
-  padding:12px;
-  box-shadow:var(--shadow);
-  display:grid;
-  grid-template-columns:1.6fr 1fr 1fr auto;
-  gap:10px;
-  animation:fadeUp .6s ease-out .2s both;
-}
 .field{display:flex;flex-direction:column;gap:4px;min-width:0}
 .field label{font-size:.7rem;font-weight:700;color:var(--cyan);text-transform:uppercase;letter-spacing:.05em}
 .field input,.field select,.field textarea{
@@ -156,7 +144,6 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
   box-shadow:0 0 0 3px rgba(8,189,245,.2);
 }
 .field select option{background:#0c1c33;color:#fff}
-.search-actions{display:flex;align-items:flex-end;gap:6px}
 
 /* PANEL CENTRAL */
 .hub-panel{
@@ -329,13 +316,9 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 
 /* PUBLICAR */
 .publish-box{margin-top:32px;background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
-.publish-grid{display:grid;grid-template-columns:1.35fr .9fr;gap:18px;margin-top:14px}
+.publish-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:14px}
 .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .span-2{grid-column:1/-1}
-.side-panel{background:rgba(8,189,245,.06);border:1px solid rgba(8,189,245,.25);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:12px}
-.side-panel h3{margin:0;font-size:1rem;color:var(--neon)}
-.steps{margin:0;padding-left:18px;color:var(--ink-soft);font-size:.88rem;display:grid;gap:6px}
-.notice{padding:10px 12px;border-radius:10px;background:rgba(6,16,30,.75);border:1px solid var(--line-soft);font-size:.84rem;color:var(--ink-soft)}
 .status-msg{display:none;padding:10px 12px;border-radius:10px;background:rgba(0,255,136,.12);border:1px solid rgba(0,255,136,.4);color:var(--neon);font-weight:600;font-size:.88rem}
 .status-msg.show{display:block}
 
@@ -401,9 +384,7 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
 .chat-send svg{width:18px;height:18px;fill:currentColor}
 .chat-footnote{font-size:.68rem;color:var(--muted);text-align:center;padding:0 10px 8px;background:#0a172b;flex-shrink:0}
 
-@media(max-width:820px){.publish-grid{grid-template-columns:1fr}}
 @media(max-width:560px){
-  .search-box{grid-template-columns:1fr}
   .hub-panel{margin:16px 12px 4px;padding:18px 12px}
   .hub-grid{gap:20px 10px}
   .hub-weather-stats{font-size:.7rem;gap:4px 8px}
@@ -429,57 +410,31 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
   .card-actions .btn{flex:1 1 100%;padding:6px 4px;font-size:.72rem;border-radius:8px}
   .media-badge,.status-badge{font-size:.62rem;padding:2px 6px}
   .media-fallback{font-size:1.1rem}
-  .mw-footer-promo{margin:14px 12px 4px;padding:18px 16px} }
+  .mw-footer-promo{margin:14px 12px 4px;padding:18px 16px}
+}
 </style></head><body>
 <header>
   <div class="nav-wrap">
     <a class="brand" href="#top">
       <span class="brand-badge">TU WEB</span>
-<span class="brand-text"><b>.COM</b></span></a>
+      <span class="brand-text"><b>.COM</b></span>
+    </a>
     <nav>
-<a class="nav-link" href="#directorio">Directorio</a>
+      <a class="nav-link" href="#directorio">Directorio</a>
       <a class="nav-link" href="#rubros">Rubros</a>
       <a class="nav-link" href="#planes">Planes</a>
-      <a class="btn btn-yellow btn-sm" href="#publicar">Publicar gratis</a></nav></div>
+      <a class="btn btn-yellow btn-sm" href="#publicar">Publicar gratis</a>
+    </nav>
+  </div>
 </header>
 
 <section class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-top">
       <div>
-        <h1>Encontrá <span class="word-rotator" id="wordRotator"><span class="word">escribanos</span></span> en Montevideo</h1>
+        <h1>Encontrá <span class="word-rotator" id="wordRotator"><span class="word">abogado</span></span></h1>
       </div>
     </div>
-    <form class="search-box" id="searchForm" role="search">
-      <div class="field">
-        <label for="qInput">¿Qué buscás?</label>
-        <input id="qInput" type="search" placeholder="Ej: escribano, lavadero, tatuajes..."/>
-      </div>
-      <div class="field">
-        <label for="zoneSelect">Barrio</label>
-        <select id="zoneSelect">
-          <option value="">Todos</option>
-          <option>Montevideo</option>
-          <option>Centro</option>
-          <option>Unión</option>
-          <option>Tacuarembó</option>
-          <option>San Gregorio de Polanco</option>
-          <option>Online</option>
-        </select>
-      </div>
-      <div class="field">
-        <label for="typeSelect">Tipo</label>
-        <select id="typeSelect">
-          <option value="">Todo</option>
-          <option>Servicio</option>
-          <option>Comercio</option>
-          <option>Juego</option>
-        </select>
-      </div>
-      <div class="search-actions">
-        <button class="btn btn-yellow" type="submit">Buscar</button>
-      </div>
-    </form>
   </div>
 </section>
 
@@ -649,7 +604,6 @@ footer{margin-top:34px;background:rgba(4,11,20,.9);border-top:1px solid var(--li
         </div>
         <div class="span-2 status-msg" id="requestStatus" role="status" aria-live="polite"></div>
       </form>
-      
     </div>
   </section>
 </main>
@@ -778,21 +732,24 @@ const RADIO_STREAM_URL = "https://traxx008.ice.infomaniak.ch/traxx008-128.mp3";
   const icon = document.getElementById("radioPlayIcon");
   const status = document.getElementById("radioStatusText");
   const audio = document.getElementById("radioAudio");
+  if(!btn || !audio) return;
   let isPlaying = false;
   const PLAY_SVG = '<path d="M8 5v14l11-7z"/>';
   const PAUSE_SVG = '<path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/>';
   function setUI(playing, label){
     isPlaying = playing;
     btn.classList.toggle("playing", playing);
-    icon.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
-    status.textContent = label || (playing ? "• EN VIVO" : "• PAUSADO");
-    status.classList.toggle("live", playing);
+    if(icon) icon.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
+    if(status){
+      status.textContent = label || (playing ? "• EN VIVO" : "• PAUSADO");
+      status.classList.toggle("live", playing);
+    }
   }
   btn.addEventListener("click", async () => {
-    if(!RADIO_STREAM_URL || !RADIO_STREAM_URL.trim()){ status.textContent = "• FALTA LINK DE RADIO"; return; }
+    if(!RADIO_STREAM_URL || !RADIO_STREAM_URL.trim()){ if(status) status.textContent = "• FALTA LINK DE RADIO"; return; }
     if(isPlaying){ audio.pause(); audio.src = ""; setUI(false, "• PAUSADO"); }
     else{
-      try{ status.textContent = "• CONECTANDO..."; audio.src = RADIO_STREAM_URL.trim(); await audio.play(); setUI(true, "• SONANDO EN VIVO"); }
+      try{ if(status) status.textContent = "• CONECTANDO..."; audio.src = RADIO_STREAM_URL.trim(); await audio.play(); setUI(true, "• SONANDO EN VIVO"); }
       catch(_){ setUI(false, "• ERROR DE CONEXIÓN"); }
     }
   });
@@ -805,17 +762,18 @@ const RADIO_STREAM_URL = "https://traxx008.ice.infomaniak.ch/traxx008-128.mp3";
   const form = document.getElementById("sugForm");
   const nameInput = document.getElementById("sugNameInput");
   const textInput = document.getElementById("sugTextInput");
-  function openSug(){ modal.classList.add("open"); setTimeout(() => textInput.focus(), 100); }
+  if(!modal || !openBtn || !form) return;
+  function openSug(){ modal.classList.add("open"); setTimeout(() => textInput && textInput.focus(), 100); }
   function closeSug(){ modal.classList.remove("open"); }
   openBtn.addEventListener("click", openSug);
-  closeBtn.addEventListener("click", closeSug);
+  if(closeBtn) closeBtn.addEventListener("click", closeSug);
   modal.addEventListener("click", e => { if(e.target === modal) closeSug(); });
   document.addEventListener("keydown", e => { if(e.key === "Escape") closeSug(); });
   form.addEventListener("submit", e => {
     e.preventDefault();
-    const msg = textInput.value.trim();
+    const msg = (textInput && textInput.value || "").trim();
     if(!msg) return;
-    const autor = nameInput.value.trim();
+    const autor = (nameInput && nameInput.value || "").trim();
     const textoWa = autor ? `Hola TINMAR, soy ${autor}. Te dejo una sugerencia para la web:\n\n${msg}` : `Hola TINMAR, te dejo una sugerencia para la web:\n\n${msg}`;
     window.open(`https://wa.me/59899295848?text=${encodeURIComponent(textoWa)}`, "_blank", "noopener");
     form.reset(); closeSug();
@@ -852,12 +810,12 @@ const LISTINGS=[
   {id:"san-gregorio-polanco",name:"San Gregorio de Polanco · Portal y turismo",type:"Servicio",category:"Turismo",zone:"San Gregorio de Polanco",phone:"099 295 848",wa:TINMAR_WA,hours:"Disponible 24h",price:"Acceso libre",featured:true,available:true,img:"",imgAlt:"San Gregorio de Polanco, Tacuarembó",web:"https://sangregoriosg.vercel.app",desc:"Guía local, playas, paseos y datos útiles de San Gregorio de Polanco en el departamento de Tacuarembó."}
 ];
 const CATEGORIES=["Todos","Abogados y Escribanos","Tatuajes","Masajes","Agro y Rural","Turismo","Juegos","Tienda","Gastronomía","Automotor"];
-const WORDS=["escribanos","lavaderos","tatuajes","masajes","agro san","el sabor de sg","san gregorio","vascolet","tienda TINMAR"];
+const WORDS=["abogado","escribanos","lavaderos","tatuajes","masajes","agro san","el sabor de sg","san gregorio","vascolet","tienda TINMAR"];
 const DEFAULT_SUGGESTIONS=["Planes web","Cómo publico","Abogados","Tienda","WhatsApp"];
 const state={q:"",zone:"",type:"",category:"Todos"};
 const chipsEl=document.getElementById("categoryChips"),gridEl=document.getElementById("listingsGrid"),activeFilterTextEl=document.getElementById("activeFilterText"),adminWaInput=document.getElementById("adminWaInput"),requestForm=document.getElementById("requestForm"),requestStatus=document.getElementById("requestStatus"),wordRotator=document.getElementById("wordRotator");
 let wordIdx=0;
-function rotateWords(){wordIdx=(wordIdx+1)%WORDS.length;const w=WORDS[wordIdx];wordRotator.innerHTML=`<span class="word">${w}</span>`}
+function rotateWords(){if(!wordRotator)return;wordIdx=(wordIdx+1)%WORDS.length;const w=WORDS[wordIdx];wordRotator.innerHTML=`<span class="word">${w}</span>`}
 setInterval(rotateWords,2200);
 function loadAdminWa(){try{const s=localStorage.getItem(ADMIN_WA_KEY);if(s&&adminWaInput)adminWaInput.value=s}catch(_){}}
 function saveAdminWa(val){const c=(val||"").replace(/\D/g,"");try{if(c)localStorage.setItem(ADMIN_WA_KEY,c)}catch(_){}return c||TINMAR_WA}
@@ -884,10 +842,28 @@ function renderListings(){
     return`<article class="card ${it.available===false?'no-disponible':''}" style="animation-delay:${i*.04}s">${mediaInner}<div class="card-body"><div class="card-top"><span class="tag">${it.category}</span></div><h3>${it.name}</h3><div class="meta">${it.zone}${it.hours?' · '+it.hours:''}</div><p class="desc">${it.desc}</p><div class="card-actions">${actionsHTML}</div></div></article>`
   }).join("");
 }
-function buildRequestMessage(){const g=id=>document.getElementById(id).value.trim();return["PEDIDO A PUBLICAR - PÁGINAS AMARILLAS UY (TINMAR)",`Nombre: ${g("pubName")}`,`Tipo: ${g("pubType")}`,`Rubro: ${g("pubCategory")}`,`Barrio: ${g("pubZone")}`,`Teléfono/WhatsApp: ${g("pubPhone")}`,`Horario: ${g("pubHours")||"A confirmar"}`,`Sitio web: ${g("pubWeb")||"(sin sitio)"}`,`Imagen: ${g("pubImage")||"(sin imagen)"}`,`Precio/Plan: ${g("pubPrice")||"A consultar"}`,`Descripción: ${g("pubDesc")}`].join("\n")}
-document.getElementById("searchForm").addEventListener("submit",e=>{e.preventDefault();state.q=document.getElementById("qInput").value;state.zone=document.getElementById("zoneSelect").value;state.type=document.getElementById("typeSelect").value;renderListings()});
+function buildRequestMessage(){const g=id=>{const el=document.getElementById(id);return el?el.value.trim():""};return["PEDIDO A PUBLICAR - PÁGINAS AMARILLAS UY (TINMAR)",`Nombre: ${g("pubName")}`,`Tipo: ${g("pubType")}`,`Rubro: ${g("pubCategory")}`,`Barrio: ${g("pubZone")}`,`Teléfono/WhatsApp: ${g("pubPhone")}`,`Horario: ${g("pubHours")||"A confirmar"}`,`Sitio web: ${g("pubWeb")||"(sin sitio)"}`,`Imagen: ${g("pubImage")||"(sin imagen)"}`,`Precio/Plan: ${g("pubPrice")||"A consultar"}`,`Descripción: ${g("pubDesc")}`].join("\n")}
+
+const searchForm=document.getElementById("searchForm");
+if(searchForm){
+  searchForm.addEventListener("submit",e=>{
+    e.preventDefault();
+    const qEl=document.getElementById("qInput"),zEl=document.getElementById("zoneSelect"),tEl=document.getElementById("typeSelect");
+    state.q=qEl?qEl.value:"";state.zone=zEl?zEl.value:"";state.type=tEl?tEl.value:"";
+    renderListings();
+  });
+}
 if(adminWaInput)adminWaInput.addEventListener("change",()=>saveAdminWa(adminWaInput.value));
-requestForm.addEventListener("submit",e=>{e.preventDefault();if(!requestForm.reportValidity())return;const adminWa=saveAdminWa(adminWaInput?adminWaInput.value:TINMAR_WA);const msg=buildRequestMessage();requestStatus.textContent="✅ Pedido listo. Se abrió WhatsApp.";requestStatus.classList.add("show");window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(msg)}`,"_blank","noopener")});
+if(requestForm){
+  requestForm.addEventListener("submit",e=>{
+    e.preventDefault();
+    if(!requestForm.reportValidity())return;
+    const adminWa=saveAdminWa(adminWaInput?adminWaInput.value:TINMAR_WA);
+    const msg=buildRequestMessage();
+    if(requestStatus){requestStatus.textContent="✅ Pedido listo. Se abrió WhatsApp.";requestStatus.classList.add("show")}
+    window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+  });
+}
 loadAdminWa();renderChips();renderListings();
 
 (function(){
@@ -918,6 +894,7 @@ loadAdminWa();renderChips();renderListings();
 
 const CHAT_QA=[
   {keys:["hola","buenas","buen dia","buenos dias","hey","saludos"],reply:"¡Hola! 👋 Soy el asistente de Páginas Amarillas UY. Puedo ayudarte a encontrar un servicio, comercio o clasificado en Montevideo. ¿Qué buscás?"},
+  {keys:["abogado","escribano","alesandre","legal"],reply:"⚖️ En el directorio figura <b>ABOGADO PABLO ALESANDRE</b> (Centro · Lun a Vie 10:00 a 18:00).",action:{label:"Ver Abogados",type:"filter",category:"Abogados y Escribanos"}},
   {keys:["plan gratis","gratis","vercel"],reply:"🆓 <b>Plan Gratis (.vercel.app)</b> ($0 en hosting Vercel): subdominio <b>.vercel.app</b>, SSL/HTTPS, carga rápida adaptable a celulares y botón directo a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["plan basico","plan básico","basico","básico","landing"],reply:"💼 <b>Plan Básico (.com)</b> (mensual o anual): dominio propio <b>.com</b>, Landing Page (1 sección moderna), diseño adaptable a celulares y botón a WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["plan premium","premium","catalogo","catálogo","multipagina","multipágina","planes","plan"],reply:"⭐ Contamos con <b>Plan Gratis (.vercel.app)</b>, <b>Plan Básico (.com)</b> y <b>Plan Premium (.com)</b> (mensual o anual, sin contratos).",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
@@ -931,42 +908,44 @@ let chatOpened=false, chatHistory=[], unreadCount=0;
 function nowStr(){const d=new Date();return d.toLocaleTimeString("es-UY",{hour:"2-digit",minute:"2-digit"})}
 function saveHistory(){try{localStorage.setItem(CHAT_HISTORY_KEY,JSON.stringify(chatHistory))}catch(_){}}
 function loadHistory(){try{const s=localStorage.getItem(CHAT_HISTORY_KEY);if(s){const arr=JSON.parse(s);if(Array.isArray(arr))return arr}}catch(_){}return []}
-function scrollChat(){requestAnimationFrame(()=>{chatBody.scrollTop=chatBody.scrollHeight})}
+function scrollChat(){requestAnimationFrame(()=>{if(chatBody)chatBody.scrollTop=chatBody.scrollHeight})}
 function renderMessage(msg,animate=true){
+  if(!chatBody)return;
   const row=document.createElement("div");row.className="msg-row "+(msg.role==="user"?"user":"bot");if(!animate)row.style.animation="none";
   const avatar=document.createElement("div");avatar.className="msg-avatar "+(msg.role==="user"?"user":"bot");avatar.textContent=msg.role==="user"?"Tú":"UY";
   const bubble=document.createElement("div");bubble.className="msg-bubble "+(msg.role==="user"?"user":"bot")+(msg.pending?" pending":"");bubble.innerHTML=msg.text+(msg.ts?`<span class="msg-time">${msg.ts}</span>`:"");
   row.appendChild(avatar);row.appendChild(bubble);chatBody.appendChild(row);scrollChat();
 }
 function pushMessage(role,text,opts={}){const msg={role,text,ts:nowStr(),pending:!!opts.pending};chatHistory.push(msg);saveHistory();if(chatOpened||role==="user")renderMessage(msg);else{unreadCount++;updateBadge()}}
-function updateBadge(){if(unreadCount>0){chatBadge.textContent=unreadCount>9?"9+":unreadCount;chatBadge.classList.add("show")}else chatBadge.classList.remove("show")}
-function showTyping(){const row=document.createElement("div");row.className="msg-row bot";row.id="typingRow";row.innerHTML=`<div class="msg-avatar bot">UY</div><div class="msg-bubble bot msg-typing"><i></i><i></i><i></i></div>`;chatBody.appendChild(row);scrollChat()}
+function updateBadge(){if(!chatBadge)return;if(unreadCount>0){chatBadge.textContent=unreadCount>9?"9+":unreadCount;chatBadge.classList.add("show")}else chatBadge.classList.remove("show")}
+function showTyping(){if(!chatBody)return;const row=document.createElement("div");row.className="msg-row bot";row.id="typingRow";row.innerHTML=`<div class="msg-avatar bot">UY</div><div class="msg-bubble bot msg-typing"><i></i><i></i><i></i></div>`;chatBody.appendChild(row);scrollChat()}
 function removeTyping(){const r=document.getElementById("typingRow");if(r)r.remove()}
-function renderSuggestions(list){chatSuggestions.innerHTML="";(list||DEFAULT_SUGGESTIONS).forEach(s=>{const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent=s;b.addEventListener("click",()=>handleUserMessage(s));chatSuggestions.appendChild(b)})}
+function renderSuggestions(list){if(!chatSuggestions)return;chatSuggestions.innerHTML="";(list||DEFAULT_SUGGESTIONS).forEach(s=>{const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent=s;b.addEventListener("click",()=>handleUserMessage(s));chatSuggestions.appendChild(b)})}
 function normalize(t){return (t||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"")}
 function matchQA(text){const t=normalize(text);for(const item of CHAT_QA){if(item.keys.some(k=>t.includes(normalize(k))))return item}return null}
 function executeAction(action){if(!action)return;if(action.type==="scroll"){closeChat();const el=document.querySelector(action.target);if(el)el.scrollIntoView({behavior:"smooth",block:"start"})}if(action.type==="filter"){closeChat();state.category=action.category;renderChips();renderListings();const dir=document.getElementById("directorio");if(dir)dir.scrollIntoView({behavior:"smooth",block:"start"})}}
 function sendConversationToAdmin(){const adminWa=saveAdminWa(adminWaInput?adminWaInput.value:TINMAR_WA);const lines=["CONVERSACIÓN DESDE EL CHAT - PÁGINAS AMARILLAS UY (TINMAR)",""];chatHistory.forEach(m=>{lines.push(`${m.role==="user"?"👤 Cliente":"🤖 Bot"}: ${m.text.replace(/<[^>]+>/g,"")}`)});window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(lines.join("\n"))}`,"_blank","noopener")}
 function handleUserMessage(text){
   const clean=(text||"").trim();if(!clean)return;
-  pushMessage("user",clean);chatInput.value="";
+  pushMessage("user",clean);if(chatInput)chatInput.value="";
   const qa=matchQA(clean);showTyping();
   setTimeout(()=>{
     removeTyping();
     if(qa){
       pushMessage("bot",qa.reply);
-      if(qa.action){const wrap=document.createElement("div");wrap.className="msg-row bot";wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent=qa.action.label;b.addEventListener("click",()=>executeAction(qa.action));wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat()}
+      if(qa.action&&chatBody){const wrap=document.createElement("div");wrap.className="msg-row bot";wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent=qa.action.label;b.addEventListener("click",()=>executeAction(qa.action));wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat()}
     }else{
       pushMessage("bot","No tengo una respuesta guardada para eso 🤔. Probá con <b>planes</b>, <b>abogado</b> o <b>publicar</b>.",{pending:true});
-      const wrap=document.createElement("div");wrap.className="msg-row bot";wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent="📨 Enviar conversación al equipo";b.addEventListener("click",sendConversationToAdmin);wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat();chatStatus.textContent="Mensaje pendiente";
+      if(chatBody){const wrap=document.createElement("div");wrap.className="msg-row bot";wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent="📨 Enviar conversación al equipo";b.addEventListener("click",sendConversationToAdmin);wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat()}
+      if(chatStatus)chatStatus.textContent="Mensaje pendiente";
     }
     renderSuggestions(DEFAULT_SUGGESTIONS);
   },550);
 }
-function openChat(){chatPanel.classList.add("open");chatFab.setAttribute("aria-expanded","true");unreadCount=0;updateBadge();if(!chatOpened){chatOpened=true;const saved=loadHistory();if(saved.length){chatHistory=saved;saved.forEach(m=>renderMessage(m,false))}else{setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY (TINMAR)</b>. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS)},250)}}setTimeout(()=>chatInput.focus(),300)}
-function closeChat(){chatPanel.classList.remove("open");chatFab.setAttribute("aria-expanded","false")}
-chatFab.addEventListener("click",()=>{if(chatPanel.classList.contains("open"))closeChat();else openChat()});
-chatClose.addEventListener("click",closeChat);
-chatForm.addEventListener("submit",e=>{e.preventDefault();handleUserMessage(chatInput.value)});
+function openChat(){if(!chatPanel||!chatFab)return;chatPanel.classList.add("open");chatFab.setAttribute("aria-expanded","true");unreadCount=0;updateBadge();if(!chatOpened){chatOpened=true;const saved=loadHistory();if(saved.length){chatHistory=saved;saved.forEach(m=>renderMessage(m,false))}else{setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY (TINMAR)</b>. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS)},250)}}setTimeout(()=>chatInput&&chatInput.focus(),300)}
+function closeChat(){if(!chatPanel||!chatFab)return;chatPanel.classList.remove("open");chatFab.setAttribute("aria-expanded","false")}
+if(chatFab)chatFab.addEventListener("click",()=>{if(chatPanel&&chatPanel.classList.contains("open"))closeChat();else openChat()});
+if(chatClose)chatClose.addEventListener("click",closeChat);
+if(chatForm)chatForm.addEventListener("submit",e=>{e.preventDefault();handleUserMessage(chatInput?chatInput.value:"")});
 setTimeout(()=>{if(!chatOpened){unreadCount=1;updateBadge()}},2500);
 </script></body></html>
