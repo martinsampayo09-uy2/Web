@@ -1,8 +1,7 @@
 <!DOCTYPE html><html lang="es">
 <head><meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
-<meta name="description" content="Directorio de servicios, comercios y clasificados en Montevideo. Incluye TINMAR: abogado, tatuajes, lavadero, masajes, agro san, el sabor de sg, juegos y planes web. Contactá por WhatsApp o teléfono."/>
-<title>web.COM</title>
+<meta name="description" content="Directorio de servicios, comercios y clasificados en Montevideo. Incluye TINMAR: abogado, tatuajes, lavadero, masajes, agro san, el sabor de sg, juegos y planes web. Contactá por WhatsApp o teléfono."/> <title>web.COM</title>
 <style>
 :root{
   --bg:#06101e;
@@ -38,21 +37,17 @@ body{
   color:var(--ink);
   line-height:1.5;
   -webkit-font-smoothing:antialiased;
-  overflow-x:hidden;
-}
+  overflow-x:hidden;}
 a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit}
 :focus-visible{outline:2px solid var(--cyan);outline-offset:2px}
-
-/* HEADER */
 header{
   position:sticky;
   top:0;
   z-index:30;
   background:rgba(6,16,30,.85);
   backdrop-filter:blur(12px);
-  border-bottom:1px solid var(--line);
-}
+  border-bottom:1px solid var(--line);}
 .nav-wrap{max-width:1160px;margin:0 auto;padding:10px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px}
 .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1rem;min-width:0}
 .brand-badge{
@@ -63,8 +58,7 @@ header{
   font-weight:900;
   letter-spacing:-.02em;
   flex-shrink:0;
-  box-shadow:0 0 15px rgba(250,204,21,.35);
-}
+  box-shadow:0 0 15px rgba(250,204,21,.35);}
 .brand-text{display:flex;flex-direction:column;min-width:0}
 .brand-text b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#fff}
 .brand small{display:block;font-size:.7rem;font-weight:600;color:var(--cyan);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -74,20 +68,17 @@ nav{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .nav-link:hover{background:var(--surface-soft);color:var(--cyan)}
 @media(min-width:820px){.nav-link{display:inline-flex}}
 
-/* BOTONES */
 .btn{
-  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+display:inline-flex;align-items:center;justify-content:center;gap:6px;
   padding:10px 14px;border-radius:11px;border:1px solid transparent;
   font-weight:700;font-size:.9rem;cursor:pointer;
   transition:transform .12s,background .15s,box-shadow .15s,border-color .15s;
-  white-space:nowrap;
-}
+  white-space:nowrap;}
 .btn:active{transform:scale(.97)}
 .btn-yellow{
   background:linear-gradient(135deg, var(--yellow), #f59e0b);
   color:var(--yellow-ink);
-  box-shadow:0 4px 14px rgba(250,204,21,.25);
-}
+  box-shadow:0 4px 14px rgba(250,204,21,.25);}
 .btn-yellow:hover{background:var(--yellow-dark);box-shadow:0 6px 20px rgba(250,204,21,.45)}
 .btn-wa{background:var(--wa);color:#041f0e;font-weight:800}
 .btn-wa:hover{background:#2ed56b;box-shadow:0 4px 16px rgba(34,197,94,.4)}
@@ -99,11 +90,9 @@ nav{display:flex;align-items:center;gap:6px;flex-shrink:0}
 .btn-plan-premium{
   background:linear-gradient(90deg,var(--cyan),var(--neon));
   color:#001321;
-  font-weight:900;
-}
+  font-weight:900;}
 .btn-plan-premium:hover{filter:brightness(1.06)}
 
-/* HERO */
 .hero{
   position:relative;
   background:linear-gradient(180deg, rgba(11,29,54,.85) 0%, rgba(6,16,30,.4) 100%);
@@ -294,7 +283,6 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .card-actions .btn{flex:1 1 auto;min-width:0}
 .card-actions .btn[disabled]{background:rgba(255,255,255,.05);color:#64748b;border-color:rgba(255,255,255,.08);cursor:not-allowed;pointer-events:none}
 
-/* PLANES WEB */
 .planes-box{margin-top:30px;background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));border:1px solid var(--line);border-radius:18px;padding:22px 16px;box-shadow:var(--shadow)}
 .planes-toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-top:4px}
 .billing-switch{display:inline-flex;padding:4px;border-radius:999px;background:#071324;border:1px solid var(--line);gap:4px}
@@ -315,7 +303,6 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 @media(max-width:720px){.compare-cta-row{grid-template-columns:1fr}}
 @media(max-width:560px){.compare-table th,.compare-table td{padding:8px 5px;font-size:.66rem}.plan-pill{padding:2px 5px;font-size:.58rem}}
 
-/* PUBLICAR */
 .publish-box{margin-top:32px;background:linear-gradient(160deg, rgba(13,31,56,.95), rgba(8,20,38,.98));border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}
 .publish-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:14px}
 .form-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
@@ -323,7 +310,6 @@ h1{margin:0 0 6px;font-size:clamp(1.5rem,5vw,2.25rem);line-height:1.15;letter-sp
 .status-msg{display:none;padding:10px 12px;border-radius:10px;background:rgba(0,255,136,.12);border:1px solid rgba(0,255,136,.4);color:var(--neon);font-weight:600;font-size:.88rem}
 .status-msg.show{display:block}
 
-/* MODAL */
 .modal-backdrop{position:fixed;inset:0;background:rgba(2,8,18,.78);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:14px;z-index:70;animation:fadeIn .15s ease-out}
 .modal-backdrop.open{display:flex}
 @keyframes fadeIn{from{opacity:0}to{opacity:1}}
@@ -336,7 +322,6 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
 .footer-inner{max-width:1160px;margin:0 auto;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .footer-inner strong{color:#fff}
 
-/* CHAT */
 .chat-fab{position:fixed;right:14px;bottom:calc(18px + env(safe-area-inset-bottom, 0px));z-index:60;width:58px;height:58px;border-radius:50%;border:none;background:linear-gradient(135deg, var(--cyan), #0284c7);color:#04101e;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 8px 25px rgba(8,189,245,.45);transition:transform .15s,box-shadow .15s}
 .chat-fab:hover{transform:translateY(-2px) scale(1.05);box-shadow:0 12px 30px rgba(8,189,245,.65)}
 .chat-fab svg{width:26px;height:26px;fill:currentColor}
@@ -412,14 +397,13 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
   .card-actions .btn{flex:1 1 100%;padding:6px 4px;font-size:.72rem;border-radius:8px}
   .media-badge,.status-badge{font-size:.62rem;padding:2px 6px}
   .media-fallback{font-size:1.1rem}
-  .mw-footer-promo{margin:14px 12px 4px;padding:18px 16px}
-}
+  .mw-footer-promo{margin:14px 12px 4px;padding:18px 16px} }
 </style></head><body>
 <header>
   <div class="nav-wrap">
     <a class="brand" href="#top">
       <span class="brand-badge">TU WEB</span>
-      <span class="brand-text"><b>.COM</b></span>
+ <span class="brand-text"><b>.COM</b></span>
     </a>
     <nav>
       <a class="nav-link" href="#directorio">Directorio</a>
@@ -444,14 +428,12 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
   <div class="hub-grid">
     <div class="hub-box">
       <div class="hub-clock-time" id="liveClock">--:--:--</div>
-      <div class="hub-clock-date" id="liveDate">Cargando fecha...</div>
-    </div>
+      <div class="hub-clock-date" id="liveDate">Cargando fecha...</div> </div>
 
     <div class="hub-box">
       <div class="hub-weather-top">
-        <span class="hub-weather-title">☀️Clima</span>
-        <span class="hub-weather-city">Montevideo</span>
-      </div>
+<span class="hub-weather-title">☀️Clima</span>
+        <span class="hub-weather-city">Montevideo</span></div>
       <div class="hub-weather-main">
         <div>
           <div class="hub-temp" id="weatherTemp">--°C</div>
@@ -463,9 +445,7 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
         <span>💨 Viento: <b id="weatherWind">--</b></span>
         <span>💧 Humedad: <b id="weatherHum">--%</b></span>
         <span>🌡️ Sensación: <b id="weatherFeels">--°C</b></span>
-        <span>🕒 Act.: <b id="weatherUpdated">--:--</b></span>
-      </div>
-    </div>
+        <span>🕒 Act.: <b id="weatherUpdated">--:--</b></span></div></div>
 
     <div class="hub-box">
 <div class="hub-radio-title">📻 RADIO</div>
@@ -481,21 +461,15 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
       <div class="hub-sug-icon" aria-hidden="true">💡</div>
    <div class="hub-sug-title">SUGERENCIA</div>
       <div class="hub-sug-sub">Ayúdanos a mejorar</div>
-      <button class="hub-sug-btn" id="openSugModalBtn" type="button">ESCRIBIR</button>
-    </div>
-  </div>
-</section>
+      <button class="hub-sug-btn" id="openSugModalBtn" type="button">ESCRIBIR</button></div> </div></section>
 
 <section class="mw-footer-promo" aria-label="Presentación web a medida">
   <div class="mw-footer-top">
     <a class="mw-wa-link" href="https://wa.me/59899295848?text=Hola%2C%20quiero%20consultar%20por%20una%20web%20.COM%20a%20medida." target="_blank" rel="noopener">
-      📲 WEBS A LA MEDIDA DE TU NEGOCIO
-    </a>
-  </div>
+ 📲 WEBS A LA MEDIDA DE TU NEGOCIO </a></div>
   <div class="mw-typewriter">
     <span id="texto-escribiendo"></span><span class="mw-cursor" aria-hidden="true"></span>
-  </div>
-</section>
+  </div></section>
 
 <main class="container">
 <div class="section-head" id="rubros"></div>
@@ -508,9 +482,7 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
 <h2 style="margin:0">💼 Tipos de contratar tu web</h2> </div>
       <div class="billing-switch" role="group" aria-label="Modalidad">
         <button type="button" class="billing-btn active" data-mode="mensual">Mensual</button>
-        <button type="button" class="billing-btn" data-mode="anual">Anual</button>
-      </div>
-    </div>
+        <button type="button" class="billing-btn" data-mode="anual">Anual</button></div></div>
 
     <div class="compare-wrap">
       <table class="compare-table">
@@ -527,9 +499,7 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
             <td>Uruguay (depende)</td>
             <td id="cmpUyGratis">$0</td>
             <td class="col-highlight" id="cmpUyBasico">USD 30–40 / mes</td>
-  <td id="cmpUyPremium">USD 65–85/mes</td>
-          </tr>
-          <tr>
+<td id="cmpUyPremium">USD 65–85/mes</td></tr><tr>
             <td>Dominio</td>
             <td>Subdominio .vercel.app</td>
             <td class="col-highlight"><span class="check-ok">✓</span> Propio .com</td>
@@ -562,13 +532,8 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
 <tr> <td>SEO, Google Maps y soporte</td>
             <td>Básico</td>
             <td class="col-highlight"><span class="check-ok">✓</span></td>
-<td><span class="check-ok">✓</span> Prioritario</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="compare-cta-row">
+<td><span class="check-ok">✓</span> Prioritario</td></tr> </tbody> </table></div>
+ <div class="compare-cta-row">
       <a href="#" data-cmp-plan="Plan Gratis (.vercel.app)" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Pedir Plan Gratis →</a>
       <a href="#" data-cmp-plan="Plan Básico (.com)" target="_blank" rel="noopener noreferrer" class="btn btn-wa">Pedir Plan Básico →</a>
       <a href="#" data-cmp-plan="Plan Premium (.com)" target="_blank" rel="noopener noreferrer" class="btn btn-plan-premium">Pedir Plan Premium →</a>
@@ -610,47 +575,35 @@ footer{margin-top:34px;margin-bottom:44px;background:rgba(4,11,20,.9);border-top
     <form id="sugForm" style="display:flex;flex-direction:column;gap:10px">
       <div class="field">
         <label for="sugNameInput">Tu nombre (opcional)</label>
-        <input id="sugNameInput" type="text" placeholder="Ej: Martín"/>
-      </div>
+        <input id="sugNameInput" type="text" placeholder="Ej: Martín"/></div>
       <div class="field">
         <label for="sugTextInput">Tu sugerencia o comentario *</label>
         <textarea id="sugTextInput" rows="4" required placeholder="Escribí qué te gustaría agregar o mejorar en TINMAR..."></textarea>
       </div>
       <button class="btn btn-wa" type="submit">📲 Enviar por WhatsApp</button>
-    </form>
-  </div>
-</div>
+    </form></div></div>
 
 <button class="chat-fab" id="chatFab" type="button" aria-label="Abrir chat" aria-expanded="false">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3C6.486 3 2 6.589 2 11c0 2.13 1.03 4.06 2.7 5.49-.2 1.02-.74 2.16-1.57 3.15-.16.19-.02.48.22.46 1.9-.15 3.53-.79 4.71-1.55.99.29 2.05.45 3.14.45 5.514 0 10-3.589 10-8s-4.486-8-10-8zm-3.5 9a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm3.5 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5zm3.5 0a1.25 1.25 0 110-2.5 1.25 1.25 0 010 2.5z"/></svg>
-  <span class="chat-badge" id="chatBadge">1</span>
-</button>
-
+  <span class="chat-badge" id="chatBadge">1</span></button>
 <section class="chat-panel" id="chatPanel" role="dialog" aria-modal="false" aria-label="Chat de Páginas Amarillas UY">
   <header class="chat-head">
     <div class="avatar">UY</div>
     <div class="chat-head-info">
       <b>Asistente Páginas Amarillas</b>
-      <small id="chatStatus">En línea</small>
-    </div>
+ <small id="chatStatus">En línea</small></div>
     <div class="chat-head-actions">
-      <button class="chat-icon-btn" id="chatClose" type="button" title="Cerrar" aria-label="Cerrar chat">X</button>
-    </div>
+      <button class="chat-icon-btn" id="chatClose" type="button" title="Cerrar" aria-label="Cerrar chat">X</button></div>
   </header>
   <div class="chat-body" id="chatBody" aria-live="polite"></div>
   <div class="chat-suggestions" id="chatSuggestions"></div>
   <form class="chat-input-row" id="chatForm" autocomplete="off">
     <input id="chatInput" type="text" placeholder="Escribí tu mensaje..." aria-label="Mensaje"/>
     <button class="chat-send" type="submit" aria-label="Enviar">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-    </button>
-  </form>
-  <div class="chat-footnote">Podés escribir libremente · Si no sé la respuesta, aviso al equipo</div>
-</section>
-
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></button></form>
+  <div class="chat-footnote">Podés escribir libremente · Si no sé la respuesta, aviso al equipo</div></section>
 <script>
 const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxfm.de/";
-
 (function(){
   const clockEl = document.getElementById("liveClock");
   const dateEl = document.getElementById("liveDate");
@@ -660,15 +613,11 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
       timeZone: "America/Montevideo", hour: "2-digit", minute: "2-digit", second: "2-digit", hour12: false
     });
     const fecha = now.toLocaleDateString("es-UY", {
-      timeZone: "America/Montevideo", weekday: "long", day: "numeric", month: "long", year: "numeric"
-    });
+      timeZone: "America/Montevideo", weekday: "long", day: "numeric", month: "long", year: "numeric"  });
     if(clockEl) clockEl.textContent = hora;
-    if(dateEl) dateEl.textContent = fecha;
-  }
+    if(dateEl) dateEl.textContent = fecha;  }
   updateClock();
-  setInterval(updateClock, 1000);
-})();
-
+  setInterval(updateClock, 1000); })();
 (function(){
   const tempEl = document.getElementById("weatherTemp");
   const descEl = document.getElementById("weatherDesc");
@@ -677,22 +626,19 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
   const humEl = document.getElementById("weatherHum");
   const feelsEl = document.getElementById("weatherFeels");
   const updEl = document.getElementById("weatherUpdated");
-
-  function weatherInfo(code, isDay){
+function weatherInfo(code, isDay){
     if(code === 0) return { text: isDay ? "Soleado Y Despejado" : "Noche Despejada Y Estrellada", icon: isDay ? "☀️" : "🌙" };
     if(code <= 2) return { text: isDay ? "Parcialmente Nublado" : "Noche Algo Nublada", icon: isDay ? "⛅" : "☁️" };
     if(code === 3) return { text: "Cielo Nublado", icon: "☁️" };
     if(code === 45 || code === 48) return { text: "Neblina", icon: "🌫️" };
     if((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) return { text: "Lluvias / Llovizna", icon: "🌧️" };
     if(code >= 95) return { text: "Tormenta Eléctrica", icon: "⛈️" };
-    return { text: "Tiempo Variable", icon: isDay ? "🌤️" : "🌙" };
-  }
-
-  async function fetchWeather(){
+    return { text: "Tiempo Variable", icon: isDay ? "🌤️" : "🌙" };}
+ async function fetchWeather(){
     try{
       const url = "https://api.open-meteo.com/v1/forecast?latitude=-34.9011&longitude=-56.1645&current=temperature_2m,relative_humidity_2m,apparent_temperature,is_day,weather_code,wind_speed_10m&timezone=America%2FMontevideo";
       const res = await fetch(url);
-      if(!res.ok) throw new Error("Error clima");
+  if(!res.ok) throw new Error("Error clima");
       const data = await res.json();
       const c = data.current;
       const info = weatherInfo(c.weather_code, c.is_day === 1);
@@ -705,13 +651,10 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
       const now = new Date();
       if(updEl) updEl.textContent = now.toLocaleTimeString("es-UY", { timeZone: "America/Montevideo", hour: "2-digit", minute: "2-digit" }) + " hs";
     }catch(_){
-      if(descEl) descEl.textContent = "Sin conexión al clima";
-    }
-  }
+      if(descEl) descEl.textContent = "Sin conexión al clima";  }  }
   fetchWeather();
   setInterval(fetchWeather, 15 * 60 * 1000);
 })();
-
 (function(){
   const btn = document.getElementById("radioToggleBtn");
   const icon = document.getElementById("radioPlayIcon");
@@ -727,19 +670,13 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
     if(icon) icon.innerHTML = playing ? PAUSE_SVG : PLAY_SVG;
     if(status){
       status.textContent = label || (playing ? "• EN VIVO" : "• PAUSADO");
-      status.classList.toggle("live", playing);
-    }
-  }
+ status.classList.toggle("live", playing);}  }
   btn.addEventListener("click", async () => {
     if(!RADIO_STREAM_URL || !RADIO_STREAM_URL.trim()){ if(status) status.textContent = "• FALTA LINK DE RADIO"; return; }
     if(isPlaying){ audio.pause(); audio.src = ""; setUI(false, "• PAUSADO"); }
     else{
       try{ if(status) status.textContent = "• CONECTANDO..."; audio.src = RADIO_STREAM_URL.trim(); await audio.play(); setUI(true, "• SONANDO EN VIVO"); }
-      catch(_){ setUI(false, "• ERROR DE CONEXIÓN"); }
-    }
-  });
-})();
-
+      catch(_){ setUI(false, "• ERROR DE CONEXIÓN"); }   }  }); })();
 (function(){
   const modal = document.getElementById("sugModal");
   const openBtn = document.getElementById("openSugModalBtn");
@@ -760,11 +697,8 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
     if(!msg) return;
     const autor = (nameInput && nameInput.value || "").trim();
     const textoWa = autor ? `Hola TINMAR, soy ${autor}. Te dejo una sugerencia para la web:\n\n${msg}` : `Hola TINMAR, te dejo una sugerencia para la web:\n\n${msg}`;
-    window.open(`https://wa.me/59899295848?text=${encodeURIComponent(textoWa)}`, "_blank", "noopener");
-    form.reset(); closeSug();
-  });
-})();
-
+window.open(`https://wa.me/59899295848?text=${encodeURIComponent(textoWa)}`, "_blank", "noopener");
+    form.reset(); closeSug();  }); })();
 (function(){
   const frases = ["Botón directo a tu WhatsApp.", "Ubicación en Google Maps.", "Diseño rápido para celulares.", "Dominio propio .COM profesional."];
   const el = document.getElementById("texto-escribiendo");
@@ -776,11 +710,7 @@ const RADIO_STREAM_URL = "https://streams.fluxfm.de/Lounge/mp3-128/streams.fluxf
     let delay = borrando ? 35 : 65;
     if(!borrando && cIdx > actual.length){ borrando = true; delay = 1800; }
     else if(borrando && cIdx < 0){ borrando = false; fIdx = (fIdx + 1) % frases.length; cIdx = 0; delay = 350; }
-    setTimeout(tick, delay);
-  }
-  tick();
-})();
-
+    setTimeout(tick, delay); } tick();})();
 const ADMIN_WA_KEY="paginas_amarillas_uy_admin_wa_v1";
 const TINMAR_WA="59899295848";
 const LISTINGS=[
@@ -819,8 +749,8 @@ function renderListings(){
     const hasWeb=it.web&&it.web.trim();
     const webBtn=hasWeb?`<a class="btn btn-web btn-sm" href="${it.web.trim()}" target="_blank" rel="noopener">🌐 Web</a>`:"";
     const mediaInner=hasWeb
-      ? `<a class="card-media" href="${it.web.trim()}" target="_blank" rel="noopener" aria-label="Ir al sitio de ${it.name}">${it.featured?'<span class="media-badge">★ Destacado</span>':''}${it.available===false?'<span class="status-badge no">🔴 No disponible</span>':'<span class="status-badge ok">🟢 Disponible</span>'}${mediaHTML(it)}</a>`
-      : `<div class="card-media">${it.featured?'<span class="media-badge">★ Destacado</span>':''}${it.available===false?'<span class="status-badge no">🔴 No disponible</span>':'<span class="status-badge ok">🟢 Disponible</span>'}${mediaHTML(it)}</div>`;
+      ? `<a class="card-media" href="${it.web.trim()}" target="_blank" rel="noopener" aria-label="Ir al sitio de ${it.name}">${mediaHTML(it)}</a>`
+      : `<div class="card-media">${mediaHTML(it)}</div>`;
     const actionsHTML = it.available===false
       ? `<a class="btn btn-outline btn-sm" href="#" disabled aria-disabled="true">No disponible</a>`
       : `<a class="btn btn-wa btn-sm" href="https://wa.me/${it.wa}?text=${waText}" target="_blank" rel="noopener">WhatsApp</a><a class="btn btn-outline btn-sm" href="tel:${it.phone.replace(/\s+/g,"")}">Llamar</a>${webBtn}`;
@@ -835,9 +765,7 @@ if(searchForm){
     e.preventDefault();
     const qEl=document.getElementById("qInput"),zEl=document.getElementById("zoneSelect"),tEl=document.getElementById("typeSelect");
     state.q=qEl?qEl.value:"";state.zone=zEl?zEl.value:"";state.type=tEl?tEl.value:"";
-    renderListings();
-  });
-}
+    renderListings(); });}
 if(adminWaInput)adminWaInput.addEventListener("change",()=>saveAdminWa(adminWaInput.value));
 if(requestForm){
   requestForm.addEventListener("submit",e=>{
@@ -846,11 +774,9 @@ if(requestForm){
     const adminWa=saveAdminWa(adminWaInput?adminWaInput.value:TINMAR_WA);
     const msg=buildRequestMessage();
     if(requestStatus){requestStatus.textContent="✅ Pedido listo. Se abrió WhatsApp.";requestStatus.classList.add("show")}
-    window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
-  });
-}
+window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+  }); }
 loadAdminWa();renderChips();renderListings();
-
 (function(){
   const btns = document.querySelectorAll(".billing-btn");
   const uyGratis = document.getElementById("cmpUyGratis");
@@ -867,18 +793,13 @@ loadAdminWa();renderChips();renderListings();
     links.forEach(a => {
       const plan = a.dataset.cmpPlan;
       const msg = `Hola, quiero consultar por el ${plan} (modalidad ${mode}, referencia UY/AR) desde Páginas Amarillas UY.`;
-      a.href = `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;
-    });
-  }
+      a.href = `https://wa.me/${wa}?text=${encodeURIComponent(msg)}`;  }); }
   btns.forEach(b => b.addEventListener("click", () => {
     mode = b.dataset.mode;
     btns.forEach(x => x.classList.toggle("active", x === b));
-    updateCompare();
-  }));
+    updateCompare(); }));
   if(adminWaInput) adminWaInput.addEventListener("change", updateCompare);
-  updateCompare();
-})();
-
+  updateCompare(); })();
 const CHAT_QA=[
   {keys:["hola","buenas","buen dia","buenos dias","hey","saludos"],reply:"¡Hola! 👋 Soy el asistente de Páginas Amarillas UY. Puedo ayudarte a encontrar un servicio, comercio o clasificado en Montevideo. ¿Qué buscás?"},
   {keys:["abogado","alesandre","legal"],reply:"⚖️ En el directorio figura <b>ABOGADO PABLO ALESANDRE</b> (Centro · Lun a Vie 10:00 a 18:00).",action:{label:"Ver Abogados",type:"filter",category:"Abogado"}},
@@ -886,11 +807,9 @@ const CHAT_QA=[
   {keys:["plan basico","plan básico","basico","básico","landing"],reply:"💼 <b>Plan Básico (.com)</b>: referencia UY USD 30–40/mes (o USD 300–380/año) y AR USD 25–35/mes (o USD 250–340/año). Dominio propio .com + WhatsApp.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["plan premium","premium","catalogo","catálogo","","multipágina","planes","plan"],reply:"⭐ <b>Plan Premium (.com completo)</b>: referencia UY USD 65–85/mes (o USD 550–780/año) y AR USD 50–75/mes (o USD 480–700/año). Multipágina, SEO/Maps y soporte prioritario.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}},
   {keys:["como publico","publicar","publicar negocio","publicar gratis","quiero aparecer","cómo publico"],reply:"Para publicar tu negocio gratis: bajá hasta la sección <b>“Publicá tu negocio gratis”</b>, completá los recuadros y tocá <b>“Enviar por WhatsApp”</b>. Revisamos la ficha y la publicamos. ¿Querés que te lleve al formulario?",action:{label:"Ir al formulario",type:"scroll",target:"#publicar"}},
-  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar en el directorio es <b>gratis</b>. Los planes web tienen referencia en USD para Uruguay y Argentina (mensual o anual) en la tabla de planes.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}}
-];
+  {keys:["cuanto cuesta","costo","precio","es gratis","tarifa"],reply:"Publicar en el directorio es <b>gratis</b>. Los planes web tienen referencia en USD para Uruguay y Argentina (mensual o anual) en la tabla de planes.",action:{label:"Ver Planes Web",type:"scroll",target:"#planes"}} ];
 const CHAT_HISTORY_KEY="paginas_amarillas_uy_chat_v1";
 const chatFab=document.getElementById("chatFab"),chatBadge=document.getElementById("chatBadge"),chatPanel=document.getElementById("chatPanel"),chatBody=document.getElementById("chatBody"),chatSuggestions=document.getElementById("chatSuggestions"),chatForm=document.getElementById("chatForm"),chatInput=document.getElementById("chatInput"),chatClose=document.getElementById("chatClose"),chatStatus=document.getElementById("chatStatus");
-
 let chatOpened=false, chatHistory=[], unreadCount=0;
 function nowStr(){const d=new Date();return d.toLocaleTimeString("es-UY",{hour:"2-digit",minute:"2-digit"})}
 function saveHistory(){try{localStorage.setItem(CHAT_HISTORY_KEY,JSON.stringify(chatHistory))}catch(_){}}
@@ -901,7 +820,7 @@ function renderMessage(msg,animate=true){
   const row=document.createElement("div");row.className="msg-row "+(msg.role==="user"?"user":"bot");if(!animate)row.style.animation="none";
   const avatar=document.createElement("div");avatar.className="msg-avatar "+(msg.role==="user"?"user":"bot");avatar.textContent=msg.role==="user"?"Tú":"UY";
   const bubble=document.createElement("div");bubble.className="msg-bubble "+(msg.role==="user"?"user":"bot")+(msg.pending?" pending":"");bubble.innerHTML=msg.text+(msg.ts?`<span class="msg-time">${msg.ts}</span>`:"");
-  row.appendChild(avatar);row.appendChild(bubble);chatBody.appendChild(row);scrollChat();
+row.appendChild(avatar);row.appendChild(bubble);chatBody.appendChild(row);scrollChat();
 }
 function pushMessage(role,text,opts={}){const msg={role,text,ts:nowStr(),pending:!!opts.pending};chatHistory.push(msg);saveHistory();if(chatOpened||role==="user")renderMessage(msg);else{unreadCount++;updateBadge()}}
 function updateBadge(){if(!chatBadge)return;if(unreadCount>0){chatBadge.textContent=unreadCount>9?"9+":unreadCount;chatBadge.classList.add("show")}else chatBadge.classList.remove("show")}
@@ -914,7 +833,7 @@ function executeAction(action){if(!action)return;if(action.type==="scroll"){clos
 function sendConversationToAdmin(){const adminWa=saveAdminWa(adminWaInput?adminWaInput.value:TINMAR_WA);const lines=["CONVERSACIÓN DESDE EL CHAT - PÁGINAS AMARILLAS UY (TINMAR)",""];chatHistory.forEach(m=>{lines.push(`${m.role==="user"?"👤 Cliente":"🤖 Bot"}: ${m.text.replace(/<[^>]+>/g,"")}`)});window.open(`https://wa.me/${adminWa}?text=${encodeURIComponent(lines.join("\n"))}`,"_blank","noopener")}
 function handleUserMessage(text){
   const clean=(text||"").trim();if(!clean)return;
-  pushMessage("user",clean);if(chatInput)chatInput.value="";
+pushMessage("user",clean);if(chatInput)chatInput.value="";
   const qa=matchQA(clean);showTyping();
   setTimeout(()=>{
     removeTyping();
@@ -924,11 +843,9 @@ function handleUserMessage(text){
     }else{
       pushMessage("bot","No tengo una respuesta guardada para eso 🤔. Probá con <b>planes</b>, <b>abogado</b> o <b>publicar</b>.",{pending:true});
       if(chatBody){const wrap=document.createElement("div");wrap.className="msg-row bot";wrap.innerHTML=`<div class="msg-avatar bot">UY</div>`;const b=document.createElement("button");b.type="button";b.className="chat-suggestion";b.textContent="📨 Enviar conversación al equipo";b.addEventListener("click",sendConversationToAdmin);wrap.appendChild(b);chatBody.appendChild(wrap);scrollChat()}
-      if(chatStatus)chatStatus.textContent="Mensaje pendiente";
-    }
+if(chatStatus)chatStatus.textContent="Mensaje pendiente";}
     renderSuggestions(DEFAULT_SUGGESTIONS);
-  },550);
-}
+  },550);}
 function openChat(){if(!chatPanel||!chatFab)return;chatPanel.classList.add("open");chatFab.setAttribute("aria-expanded","true");unreadCount=0;updateBadge();if(!chatOpened){chatOpened=true;const saved=loadHistory();if(saved.length){chatHistory=saved;saved.forEach(m=>renderMessage(m,false))}else{setTimeout(()=>{pushMessage("bot","¡Hola! 👋 Soy el asistente de <b>Páginas Amarillas UY (TINMAR)</b>. ¿En qué te ayudo?");renderSuggestions(DEFAULT_SUGGESTIONS)},250)}}setTimeout(()=>chatInput&&chatInput.focus(),300)}
 function closeChat(){if(!chatPanel||!chatFab)return;chatPanel.classList.remove("open");chatFab.setAttribute("aria-expanded","false")}
 if(chatFab)chatFab.addEventListener("click",()=>{if(chatPanel&&chatPanel.classList.contains("open"))closeChat();else openChat()});
